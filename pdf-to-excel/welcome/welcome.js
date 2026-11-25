@@ -35,6 +35,17 @@ ask({ type: 'WELCOME_OPEN', keys }).then(r => {
     }
     if (r.app) for (const el of document.querySelectorAll('[data-i18n-app]:not([data-i18n])')) el.textContent = r.app;
     if (r.lang) document.documentElement.lang = r.lang;
+    if (r.canOpenPanel) document.getElementById('openPanelWrap').hidden = false;
   }
   show();
+});
+
+// Кнопка «Открыть» (1.1.5, E37): сообщение уходит прямо в обработчике клика — иначе Chrome
+// не даст расширению открыть панель. Не открылась → ведём к шагу 2 (иконка на панели).
+document.getElementById('openPanel').addEventListener('click', () => {
+  ask({ type: 'OPEN_PANEL' }).then(r => {
+    if (r && r.ok) return;
+    document.getElementById('openPanelWrap').hidden = true;
+    document.querySelectorAll('.step-block')[1]?.scrollIntoView({ behavior: 'smooth' });
+  });
 });
