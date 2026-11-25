@@ -37,7 +37,33 @@ ask({ type: 'WELCOME_OPEN', keys }).then(r => {
     if (r.lang) document.documentElement.lang = r.lang;
     if (r.canOpenPanel) document.getElementById('openPanelWrap').hidden = false;
   }
+  // pinned с 1.1.5: true = иконка на панели (A, «как пользоваться»), false = нет (B + опрос).
+  // У 1.1.4 поля нет: остаётся B без опроса, WELCOME_PIN она не знает.
+  if (r?.pinned === true) document.body.classList.add('pinned');
+  if (r?.pinned === false) pollPin();
   show();
+});
+
+// Юзер закрепляет иконку прямо поверх этой страницы: раз в 2 с спрашиваем, закрепил → A с отметкой «Pinned ✓».
+function pollPin() {
+  const timer = setInterval(async () => {
+    if (document.hidden) return;
+    const r = await ask({ type: 'WELCOME_PIN' });
+    if (!r?.pinned) return;
+    clearInterval(timer);
+    document.getElementById('pinned-ok').hidden = false;
+    document.body.classList.add('pinned');
+  }, 2000);
+}
+
+// A: «Не видно иконку?» раскрывает шаг закрепления прямо под ссылкой.
+const pinLink = document.getElementById('pin-link');
+pinLink.addEventListener('click', e => {
+  e.preventDefault();
+  const pin = document.getElementById('pin');
+  pinLink.after(pin);
+  document.body.classList.add('show-pin');
+  pin.scrollIntoView({ behavior: 'smooth' });
 });
 
 // Кнопка «Открыть» (1.1.5, E37): сообщение уходит прямо в обработчике клика — иначе Chrome
@@ -46,6 +72,8 @@ document.getElementById('openPanel').addEventListener('click', () => {
   ask({ type: 'OPEN_PANEL' }).then(r => {
     if (r && r.ok) return;
     document.getElementById('openPanelWrap').hidden = true;
-    document.querySelectorAll('.step-block')[1]?.scrollIntoView({ behavior: 'smooth' });
+    // в A шаг 2 скрыт: ведём к «как пользоваться»
+    const to = document.body.classList.contains('pinned') ? document.querySelector('.how') : document.querySelectorAll('.step-block')[1];
+    to?.scrollIntoView({ behavior: 'smooth' });
   });
 });
