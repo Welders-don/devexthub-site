@@ -1,0 +1,44 @@
+# Devexthub
+
+> Free browser tools and Chrome extensions by Devexthub: PDF to Excel conversion, image-to-text OCR, and AI image enhancement. Each tool runs in the browser, no uploads for on-device tools, no sign-up. PDF AI conversion sends the file to a server, which deletes files on a schedule.
+
+Main site: https://www.devexthub.com/
+
+## Tools
+
+- [PDF to Excel](https://www.devexthub.com/pdf-to-excel/): Convert PDF tables to Excel (.xlsx) online or with the Chrome extension. Files with selectable text only.
+- [Bank Statement PDF to Excel](https://www.devexthub.com/pdf-to-excel/bank-statement/): Turn a bank statement PDF into a spreadsheet.
+- [PDF to CSV](https://www.devexthub.com/pdf-to-csv/): Extract PDF tables as CSV.
+- [PDF to Text](https://www.devexthub.com/pdf-to-text/): Pull plain text out of a PDF.
+- [Make PDF Searchable](https://www.devexthub.com/make-pdf-searchable/): Add a text layer to a scanned PDF.
+- [Extract Text from Image](https://www.devexthub.com/extract-text-from-image/): OCR for PNG, JPG and screenshots in 19 languages, runs in the browser. Also a Chrome extension that grabs text from any web page.
+- [Image to Word](https://www.devexthub.com/image-to-word/): Convert a picture to an editable Word (.docx) file.
+- [Translate Picture](https://www.devexthub.com/translate-picture/): OCR plus translation of text in images.
+- [Image Enhancer](https://www.devexthub.com/image-enhancer/): AI upscaler and enhancer for small, blurry or compressed photos. Runs on your device.
+- [Unblur Image](https://www.devexthub.com/unblur-image/): Sharpen blurry pictures online.
+- [AI Image Upscaler](https://www.devexthub.com/ai-image-upscaler/): Enlarge photos up to 4x with a local AI model.
+- [Resize Image](https://www.devexthub.com/resize-image/): Resize photos right in the browser.
+- [Brighten Image](https://www.devexthub.com/brighten-image/): Fix dark photos online.
+- [Change Image Color](https://www.devexthub.com/change-image-color/): Adjust image colors in the browser.
+- [Scan QR Code from Image](https://www.devexthub.com/scan-qr-code-from-image/): Read a QR code from a picture or screenshot.
+
+## Guides
+
+- [Blog](https://www.devexthub.com/blog/): All guides.
+- [Best PDF to Excel Chrome Extension](https://www.devexthub.com/blog/best-pdf-to-excel-chrome-extension/)
+- [How to Convert a PDF Table to Excel](https://www.devexthub.com/blog/how-to-convert-a-pdf-table-to-excel/)
+- [How to Convert a Scanned PDF to Excel](https://www.devexthub.com/blog/how-to-convert-a-scanned-pdf-to-excel/)
+- [How to Convert a Bank Statement PDF to Excel](https://www.devexthub.com/blog/how-to-convert-a-bank-statement-pdf-to-excel/)
+- [Best OCR Chrome Extension](https://www.devexthub.com/blog/best-ocr-chrome-extension/)
+- [How to Copy Text from an Image](https://www.devexthub.com/blog/how-to-copy-text-from-an-image/)
+- [How to Convert JPG or PNG to Text](https://www.devexthub.com/blog/how-to-convert-jpg-or-png-to-text/)
+- [Best Image Enhancer Chrome Extension](https://www.devexthub.com/blog/best-image-enhancer-chrome-extension/)
+- [How to Unblur a Picture](https://www.devexthub.com/blog/how-to-unblur-a-picture/)
+- [How to Make an Image Higher Resolution](https://www.devexthub.com/blog/how-to-make-an-image-higher-resolution/)
+- [How to Fix a Blurry Photo](https://www.devexthub.com/blog/how-to-fix-a-blurry-photo/)
+
+## About
+
+- [Privacy Policy](https://www.devexthub.com/privacy-policy/): What each tool does with your files.
+- [Terms](https://www.devexthub.com/terms/)
+- [Refund Policy](https://www.devexthub.com/refund-policy/)
