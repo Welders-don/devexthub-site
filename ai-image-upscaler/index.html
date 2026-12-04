@@ -16,9 +16,9 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"How do I upscale an image with AI?","acceptedAnswer":{"@type":"Answer","text":"Pick 2x or 4x above the drop area, then drop the photo or paste it with Ctrl+V. The AI model runs in your browser, shows the result next to the original and saves a PNG twice or four times as wide and tall."}},
-{"@type":"Question","name":"How do I make an image higher resolution?","acceptedAnswer":{"@type":"Answer","text":"Upscale it: 2x turns a 1000 \u00d7 750 photo into 2000 \u00d7 1500 pixels, 4x into 4000 \u00d7 3000. Plain resizing just stretches pixels; the AI upscaler adds sharp edges and detail, so the bigger photo stays clean."}},
-{"@type":"Question","name":"2x or 4x: which should I choose?","acceptedAnswer":{"@type":"Answer","text":"2x for most photos: it is faster and looks natural. 4x for very small images such as thumbnails, avatars or old web pictures under 600 pixels."}},
-{"@type":"Question","name":"Is there a size limit?","acceptedAnswer":{"@type":"Answer","text":"Photos up to 4 megapixels (about 2300 \u00d7 1700). That is exactly where small images need upscaling; a photo bigger than that is already high resolution."}},
+{"@type":"Question","name":"How do I make an image higher resolution?","acceptedAnswer":{"@type":"Answer","text":"Upscale it: 2x turns a 1000 \u00d7 750 photo into 2000 \u00d7 1500 pixels, 4x into 4000 \u00d7 3000. Plain resizing just stretches pixels. The AI upscaler adds sharp edges and detail, so the bigger photo stays clean."}},
+{"@type":"Question","name":"2x or 4x: which should I choose?","acceptedAnswer":{"@type":"Answer","text":"2x for most photos: it looks natural. 4x for very small images such as thumbnails, avatars or old web pictures under 600 pixels."}},
+{"@type":"Question","name":"Is there a size limit?","acceptedAnswer":{"@type":"Answer","text":"Photos up to 4 megapixels (about 2300 \u00d7 1700). That is exactly where small images need upscaling. A photo bigger than that is already high resolution."}},
 {"@type":"Question","name":"Is it free and private?","acceptedAnswer":{"@type":"Answer","text":"Yes. Free, no sign-up, no watermark. The photo is upscaled on your own device and never uploaded; only the AI model is downloaded once."}}]}
 </script>
 <meta property="og:title" content="AI image upscaler, free and online">
@@ -90,7 +90,7 @@
         <label class="iew-drop" id="iew-drop" for="iew-file">
           <input class="iew-hide" type="file" id="iew-file" accept="image/*">
           <b>Drop a photo here</b>
-          <span>or paste it with Ctrl+V &middot; JPG, PNG, WEBP up to 4 MP &middot; 2x or 4x bigger</span><br>
+          <span>or paste it with Ctrl+V &middot; JPG, PNG, WEBP up to 4 MP</span><br>
           <span class="btn">Choose image</span>
         </label>
       </div>
@@ -98,7 +98,7 @@
       <div id="iew-busy" class="iew-box" hidden>
         <h3 id="iew-status">Starting&hellip;</h3>
         <progress id="iew-bar" max="1"></progress>
-        <p>The first run downloads the AI model once (about 10 MB with the engine), after that it starts in seconds.</p>
+        <p>The first run downloads the AI model once (a few MB); the first photo takes a little longer, after that it is fast.</p>
         <p id="iew-slow" hidden>This browser has no graphics acceleration, so the AI runs on the processor and takes longer. The Chrome extension uses several processor cores and is faster.</p>
         <button type="button" class="iew-link" id="iew-cancel">Cancel</button>
       </div>
@@ -130,7 +130,7 @@
         <button type="button" class="iew-link iew-again">Choose another photo</button>
       </div>
 
-      <p class="iew-private">Nothing is uploaded: the photo is enhanced on your own device.</p>
+      <p class="iew-private">Nothing is uploaded. The photo is enhanced on your own device.</p>
       <p class="iew-private">Only need to change the size or the KB? <a href="../resize-image/">Resize an image</a>.</p>
     </div>
   </section>
@@ -140,7 +140,7 @@
       <h2>How to upscale a photo</h2>
       <div class="grid3">
         <div class="card"><span class="step-num">1</span><h3>Pick 2x or 4x</h3><p>2x for everyday photos, 4x for tiny images and thumbnails.</p></div>
-        <div class="card"><span class="step-num">2</span><h3>Drop the photo</h3><p>JPG, PNG or WEBP up to 4 MP. The AI model loads once, then starts in seconds.</p></div>
+        <div class="card"><span class="step-num">2</span><h3>Drop the photo</h3><p>JPG, PNG or WEBP up to 4 MP. The AI model loads once, then it starts.</p></div>
         <div class="card"><span class="step-num">3</span><h3>Compare and save</h3><p>Drag the slider to compare with the original, then download the bigger PNG.</p></div>
       </div>
     </div>
@@ -156,15 +156,15 @@
         </details>
         <details>
           <summary>How do I make an image higher resolution?</summary>
-          <p>Upscale it: 2x turns a 1000 × 750 photo into 2000 × 1500 pixels, 4x into 4000 × 3000. Plain resizing just stretches pixels; the AI upscaler adds sharp edges and detail, so the bigger photo stays clean.</p>
+          <p>Upscale it: 2x turns a 1000 × 750 photo into 2000 × 1500 pixels, 4x into 4000 × 3000. Plain resizing just stretches pixels. The AI upscaler adds sharp edges and detail, so the bigger photo stays clean.</p>
         </details>
         <details>
           <summary>2x or 4x: which should I choose?</summary>
-          <p>2x for most photos: it is faster and looks natural. 4x for very small images such as thumbnails, avatars or old web pictures under 600 pixels.</p>
+          <p>2x for most photos: it looks natural. 4x for very small images such as thumbnails, avatars or old web pictures under 600 pixels.</p>
         </details>
         <details>
           <summary>Is there a size limit?</summary>
-          <p>Photos up to 4 megapixels (about 2300 × 1700). That is exactly where small images need upscaling; a photo bigger than that is already high resolution.</p>
+          <p>Photos up to 4 megapixels (about 2300 × 1700). That is exactly where small images need upscaling. A photo bigger than that is already high resolution.</p>
         </details>
         <details>
           <summary>Is it free and private?</summary>
